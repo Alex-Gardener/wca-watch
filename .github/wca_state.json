@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-05T00:03:23+00:00",
-  "last_announced_at": "2026-12-04T18:22:57.000Z",
+  "last_checked_at": "2026-12-05T08:16:27+00:00",
+  "last_announced_at": "2026-12-05T00:09:49.000Z",
   "recent_ids": [
+    "MaitlandMasters2027",
     "OnewheroAutumn2027",
     "PlanetarioFTOMedellin2027",
     "BienvenidoFTOAvesMaria2027",
@@ -502,7 +503,6 @@
     "FTOpenUtah2027",
     "MITFall2026",
     "VenezuelaNationals2026",
-    "NatsWarmUpGanja2026",
-    "FTOTourLegnica2027"
+    "NatsWarmUpGanja2026"
   ]
 }
