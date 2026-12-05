@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-04T08:28:29+00:00",
-  "last_announced_at": "2026-12-04T04:07:12.000Z",
+  "last_checked_at": "2026-12-05T00:03:23+00:00",
+  "last_announced_at": "2026-12-04T18:22:57.000Z",
   "recent_ids": [
+    "OnewheroAutumn2027",
+    "PlanetarioFTOMedellin2027",
     "BienvenidoFTOAvesMaria2027",
     "NationalTrailOpenOH2027",
     "FirstTurnsSveio2027",
@@ -501,8 +503,6 @@
     "MITFall2026",
     "VenezuelaNationals2026",
     "NatsWarmUpGanja2026",
-    "FTOTourLegnica2027",
-    "FTOTourBoleslawiec2027",
-    "FTOTourJeleniaGora2027"
+    "FTOTourLegnica2027"
   ]
 }
