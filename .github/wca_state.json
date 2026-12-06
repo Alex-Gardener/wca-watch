@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-06T13:50:41+00:00",
-  "last_announced_at": "2026-12-06T12:32:16.000Z",
+  "last_checked_at": "2026-12-06T21:41:50+00:00",
+  "last_announced_at": "2026-12-06T18:48:03.000Z",
   "recent_ids": [
+    "VERKXXVII2027",
+    "FalmouthIceCubes2027",
     "ImbaburaOpen2027",
     "SingaporeSpecialJan2027",
     "FTO20Israel2027",
@@ -501,8 +503,6 @@
     "VegasSpeedcubin2026",
     "MadisonWinter2027",
     "SonoranSideEvents2026",
-    "BlakstadOpen2026",
-    "FTOpenPerth2027",
-    "VinnytsiaNovemberDays2026"
+    "BlakstadOpen2026"
   ]
 }
