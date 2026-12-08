@@ -1,9 +1,20 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-06T21:41:50+00:00",
-  "last_announced_at": "2026-12-06T18:48:03.000Z",
+  "last_checked_at": "2026-12-08T03:43:03+00:00",
+  "last_announced_at": "2026-12-08T00:53:23.000Z",
   "recent_ids": [
+    "KnummenKuutionvaantelyt2027",
+    "HyvinkaaFTOpen2027",
+    "HotelForum2027",
+    "Seattle3LetterAcronyms2027",
+    "OldhamCountySprinting2027",
+    "BakuWinterFTOpen2027",
+    "LeadershipKyivJanuary2027",
+    "BITSPilaniFTOpen2027",
+    "CanberraAutumnSunday2027",
+    "CanberraAutumnSaturday2027",
+    "PinoyBigCubesOpen2027",
     "VERKXXVII2027",
     "FalmouthIceCubes2027",
     "ImbaburaOpen2027",
@@ -492,17 +503,6 @@
     "UCSDWeeknightsX2026",
     "IISERKolkataAutumnOpen2026",
     "LosBanosSpeedcubingOpen2026",
-    "CuriousGeorgetown2026",
-    "TicinoOpen2026",
-    "MegaMixIsrael2026",
-    "HainanOpen2026",
-    "HungarianAllRounder92026",
-    "BudapestSpecial2026",
-    "JaverianaCalialCubo2026",
-    "IIAquaticoAclimacao2026",
-    "VegasSpeedcubin2026",
-    "MadisonWinter2027",
-    "SonoranSideEvents2026",
-    "BlakstadOpen2026"
+    "CuriousGeorgetown2026"
   ]
 }
