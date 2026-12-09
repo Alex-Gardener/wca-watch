@@ -1,9 +1,13 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-09T01:24:45+00:00",
-  "last_announced_at": "2026-12-08T20:18:38.000Z",
+  "last_checked_at": "2026-12-09T13:25:47+00:00",
+  "last_announced_at": "2026-12-09T12:09:53.000Z",
   "recent_ids": [
+    "RoadtoDM27Jylland2027",
+    "FTORopazi2027",
+    "KCFNakuruExpoI2027",
+    "KCFNairobiExpoI2027",
     "PleaseBeSolvedUBC2027",
     "FatimaOpen2027",
     "KnummenKuutionvaantelyt2027",
@@ -499,10 +503,6 @@
     "GreenOHFall2026",
     "CostaRicaNationals2026",
     "GrazFTO2027",
-    "DontDNFDallas2026",
-    "HvidovreJulecubing2026",
-    "SingaporeTwoDayDec2026",
-    "UCSDWeeknightsX2026",
-    "IISERKolkataAutumnOpen2026"
+    "DontDNFDallas2026"
   ]
 }
