@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-08T03:43:03+00:00",
-  "last_announced_at": "2026-12-08T00:53:23.000Z",
+  "last_checked_at": "2026-12-09T01:24:45+00:00",
+  "last_announced_at": "2026-12-08T20:18:38.000Z",
   "recent_ids": [
+    "PleaseBeSolvedUBC2027",
+    "FatimaOpen2027",
     "KnummenKuutionvaantelyt2027",
     "HyvinkaaFTOpen2027",
     "HotelForum2027",
@@ -501,8 +503,6 @@
     "HvidovreJulecubing2026",
     "SingaporeTwoDayDec2026",
     "UCSDWeeknightsX2026",
-    "IISERKolkataAutumnOpen2026",
-    "LosBanosSpeedcubingOpen2026",
-    "CuriousGeorgetown2026"
+    "IISERKolkataAutumnOpen2026"
   ]
 }
