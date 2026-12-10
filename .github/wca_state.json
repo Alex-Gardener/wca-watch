@@ -1,9 +1,14 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-10T04:27:08+00:00",
-  "last_announced_at": "2026-12-10T04:20:52.000Z",
+  "last_checked_at": "2026-12-10T20:03:33+00:00",
+  "last_announced_at": "2026-12-10T16:06:04.000Z",
   "recent_ids": [
+    "MichiganMini512027",
+    "MichiganMini502027",
+    "MichiganMini492027",
+    "UpintheNorthAlaska2027",
+    "RegresoaClasesBogota2027",
     "ScrantonScrambleB2027",
     "ScrantonScrambleA2027",
     "NiteroiPUDOpen2027",
@@ -498,11 +503,6 @@
     "AvenidaChileXXXIX2026",
     "FMCPenangSprint2026",
     "FMCItaly2026",
-    "BacktoBrno2026",
-    "PreNacionalCbba2026",
-    "BulgarianNationals2026",
-    "IxellesOpen2026",
-    "GuildfordFTODayOne2027",
-    "AirdrieFTODayOne2027"
+    "BacktoBrno2026"
   ]
 }
