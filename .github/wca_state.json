@@ -1,9 +1,15 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-11T10:32:22+00:00",
-  "last_announced_at": "2026-12-11T09:59:39.000Z",
+  "last_checked_at": "2026-12-12T04:00:08+00:00",
+  "last_announced_at": "2026-12-12T03:45:47.000Z",
   "recent_ids": [
+    "IrvineWeeknightsI2027",
+    "BarbertonOHMini102027",
+    "MichiganMini542027",
+    "MichiganMini532027",
+    "MichiganMini522027",
+    "GoldenSquareShopping2027",
     "WuhanWinterWhiz2027",
     "Cube4funLublinFTOWinter2027",
     "HappySuseong2027",
@@ -497,12 +503,6 @@
     "ShenyangWinterLeague3x3I2026",
     "FiveBlindGrindPhaseThreeBarg2026",
     "FiveBlindinTashkentPhaseFour2026",
-    "ForcaTotalaoOctaedroSBC2027",
-    "GreatLakesChampionship2027",
-    "HeartlandChampionship2027",
-    "SideQuestsIstanbul2026",
-    "HanoiChessNCube2026",
-    "FridayThe13thSkewbIsrael2026",
-    "VarazdinOpen2026"
+    "ForcaTotalaoOctaedroSBC2027"
   ]
 }
