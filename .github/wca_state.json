@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-12T04:00:08+00:00",
-  "last_announced_at": "2026-12-12T03:45:47.000Z",
+  "last_checked_at": "2026-12-12T19:58:19+00:00",
+  "last_announced_at": "2026-12-12T13:24:06.000Z",
   "recent_ids": [
+    "GwadaCubing2027",
+    "VIIIRecifeOpen2027",
     "IrvineWeeknightsI2027",
     "BarbertonOHMini102027",
     "MichiganMini542027",
@@ -501,8 +503,6 @@
     "ShenyangWinterLeague3x3III2026",
     "ShenyangWinterLeague3x3II2026",
     "ShenyangWinterLeague3x3I2026",
-    "FiveBlindGrindPhaseThreeBarg2026",
-    "FiveBlindinTashkentPhaseFour2026",
-    "ForcaTotalaoOctaedroSBC2027"
+    "FiveBlindGrindPhaseThreeBarg2026"
   ]
 }
