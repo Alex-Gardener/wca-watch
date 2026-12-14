@@ -1,9 +1,17 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-13T08:27:45+00:00",
-  "last_announced_at": "2026-12-13T02:11:58.000Z",
+  "last_checked_at": "2026-12-14T00:03:38+00:00",
+  "last_announced_at": "2026-12-13T22:01:44.000Z",
   "recent_ids": [
+    "FTOComestoGujarat2027",
+    "HiroshimaSpring2027",
+    "OhioStateWinter2027",
+    "FSUbers1302027",
+    "LivermoreOpen2027",
+    "ClockingOutMountComfort2027",
+    "OttawaBlindfolded2027",
+    "HungarianAllRounder12027",
     "ScuolaSchanfCubing2027",
     "GwadaCubing2027",
     "VIIIRecifeOpen2027",
@@ -495,14 +503,6 @@
     "CubeMoreinArdmore2026",
     "FosterCityMiniII2026",
     "LElianaOpen2026",
-    "GemCityAirplaneMode2026",
-    "CubingOxford2026",
-    "ItalianQuietChampionship2026",
-    "HongKongChampionship2026",
-    "SidesBahiaX2026",
-    "BignBlindFinprov2026",
-    "ShenyangWinterLeague3x3III2026",
-    "ShenyangWinterLeague3x3II2026",
-    "ShenyangWinterLeague3x3I2026"
+    "GemCityAirplaneMode2026"
   ]
 }
