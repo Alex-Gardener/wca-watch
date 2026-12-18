@@ -1,9 +1,13 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-17T20:59:59+00:00",
-  "last_announced_at": "2026-12-17T20:53:18.000Z",
+  "last_checked_at": "2026-12-18T12:19:39+00:00",
+  "last_announced_at": "2026-12-18T12:06:11.000Z",
   "recent_ids": [
+    "HurlubiksCubeMouscron2027",
+    "VltavaFMCSummer2027",
+    "PhitsanulokJanWeekend2027",
+    "PloiestiCubing2027",
     "PuertoRicoCubingOpen2027",
     "VERKXXVIII2027",
     "BelpreShapesandSlices2027",
@@ -499,10 +503,6 @@
     "NedlandsSummer2027",
     "SacQuietWinter2027",
     "SacCubingXXV2027",
-    "ThankscubingNY2026",
-    "DobbsFerryDecathlon2026",
-    "SuperDuperSanDiego2027",
-    "FMCundertheMistletoe2026",
-    "ThankscubingQuietNY2026"
+    "ThankscubingNY2026"
   ]
 }
