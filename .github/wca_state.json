@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-18T17:49:15+00:00",
-  "last_announced_at": "2026-12-18T17:47:41.000Z",
+  "last_checked_at": "2026-12-18T21:45:28+00:00",
+  "last_announced_at": "2026-12-18T20:45:29.000Z",
   "recent_ids": [
+    "AmoreAmorebietaOpen2027",
+    "ICantSeeDenver2027",
     "UCSBJanuaryWeekday2027",
     "HurlubiksCubeMouscron2027",
     "VltavaFMCSummer2027",
@@ -501,8 +503,6 @@
     "KenyaNationals2026",
     "IIUMEGPOpen2026",
     "NanchangWinter2026",
-    "NedlandsSummer2027",
-    "SacQuietWinter2027",
-    "SacCubingXXV2027"
+    "NedlandsSummer2027"
   ]
 }
