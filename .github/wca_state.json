@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-19T06:49:50+00:00",
-  "last_announced_at": "2026-12-19T03:56:29.000Z",
+  "last_checked_at": "2026-12-19T13:00:56+00:00",
+  "last_announced_at": "2026-12-19T12:11:39.000Z",
   "recent_ids": [
+    "PhnomPenhOpen2027",
     "PiDayFMC2027",
     "AmoreAmorebietaOpen2027",
     "ICantSeeDenver2027",
@@ -502,7 +503,6 @@
     "CaloocanCubeOpenI2026",
     "SecretHwawon2026",
     "KenyaNationals2026",
-    "IIUMEGPOpen2026",
-    "NanchangWinter2026"
+    "IIUMEGPOpen2026"
   ]
 }
