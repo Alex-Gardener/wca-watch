@@ -1,9 +1,17 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-19T23:57:51+00:00",
-  "last_announced_at": "2026-12-19T22:36:35.000Z",
+  "last_checked_at": "2026-12-20T16:00:16+00:00",
+  "last_announced_at": "2026-12-20T14:26:20.000Z",
   "recent_ids": [
+    "ADYPUPuneCubeOpen2027",
+    "WolfpackWednesdayNCX2027",
+    "WolfpackWednesdayNCIX2027",
+    "WolfpackWednesdayNCVIII2027",
+    "WolfpackWednesdayNCVII2027",
+    "WolfpackWednesdayNCVI2027",
+    "VelillaOpen2027",
+    "CorkSpring2027",
     "AllEventsinOrebro2027",
     "LarchmontEvens2027",
     "TorontoWeeknightsIV2027",
@@ -495,14 +503,6 @@
     "IHopeItsSolvedEdmonton2026",
     "SideEventsMistletoeFXBG2026",
     "AarhusBeginnersClash2026",
-    "SenderoTijuana2026",
-    "MetroTownSpeedcubingOpen2026",
-    "RiverHawks2Maine2027",
-    "WJPermsPA2026",
-    "GLSGdanskVII2026",
-    "AmsTurnDam2026",
-    "DelhiNovemberCubeOpen2026",
-    "EarlySunsetsMonroeville2027",
-    "GuangzhouQuietDay2026"
+    "SenderoTijuana2026"
   ]
 }
