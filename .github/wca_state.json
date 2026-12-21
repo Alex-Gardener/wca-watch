@@ -1,9 +1,14 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-21T04:53:44+00:00",
-  "last_announced_at": "2026-12-21T03:07:29.000Z",
+  "last_checked_at": "2026-12-21T21:33:55+00:00",
+  "last_announced_at": "2026-12-21T21:27:16.000Z",
   "recent_ids": [
+    "IITBhubaneswarCubeOpen2027",
+    "FredericksburgWinter2027",
+    "Uppsalaligan1Bubble2027",
+    "AroundtheClockGreenBay2027",
+    "GANCebuCNYOpen2027",
     "OmahaOddballs2027",
     "PoitOupen2027",
     "ADYPUPuneCubeOpen2027",
@@ -498,11 +503,6 @@
     "NorthDakotaAeroCubers2027",
     "KantoFMC2026",
     "DCHydCubeOpenNovember2026",
-    "FTOIceBreakerMinnesota2027",
-    "BuchoOpenHonduras2026",
-    "CuboemEtapasVilaVelha2026",
-    "CatskillsFall2026",
-    "IHopeItsSolvedEdmonton2026",
-    "SideEventsMistletoeFXBG2026"
+    "FTOIceBreakerMinnesota2027"
   ]
 }
