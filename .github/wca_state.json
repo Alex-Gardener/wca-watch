@@ -1,9 +1,13 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-23T03:11:43+00:00",
-  "last_announced_at": "2026-12-23T02:20:33.000Z",
+  "last_checked_at": "2026-12-23T10:42:58+00:00",
+  "last_announced_at": "2026-12-23T10:37:38.000Z",
   "recent_ids": [
+    "FTOBahia2027",
+    "WPIWinter2027",
+    "OaklandCountyQuietFMC2027",
+    "FredericksburgFrenzy2027",
     "CubismoMARExpressMDQ2027",
     "WelcomeFTOAthens2027",
     "ChengduWelcomingSpring2027",
@@ -499,10 +503,6 @@
     "CyprusNationals2026",
     "SFRAASideOpen2026",
     "BacktoSquare1inRottne2026",
-    "MadaSeasonClosing2026",
-    "WC2027",
-    "LisboaChampionship2026",
-    "UCSBNovemberWeekday2026",
-    "TorontoWeeknightsIII2026"
+    "MadaSeasonClosing2026"
   ]
 }
