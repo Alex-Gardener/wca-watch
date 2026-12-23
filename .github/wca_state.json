@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-23T17:47:23+00:00",
-  "last_announced_at": "2026-12-23T16:57:53.000Z",
+  "last_checked_at": "2026-12-23T22:43:32+00:00",
+  "last_announced_at": "2026-12-23T20:38:28.000Z",
   "recent_ids": [
+    "AVMWinter2027",
     "FMCBLRJan2027",
     "NorthLakesClockClash2027",
     "CFGoesCrazyIIIBrzeziny2027",
@@ -502,7 +503,6 @@
     "UCSDPBQ2026",
     "NorfolkWinter2027",
     "FMCCubingChina2026",
-    "DomazliceWinter2026",
-    "BrightonOddDay2027"
+    "DomazliceWinter2026"
   ]
 }
