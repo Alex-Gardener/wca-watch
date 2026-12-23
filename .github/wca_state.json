@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-22T17:53:49+00:00",
-  "last_announced_at": "2026-12-22T15:49:54.000Z",
+  "last_checked_at": "2026-12-23T03:11:43+00:00",
+  "last_announced_at": "2026-12-23T02:20:33.000Z",
   "recent_ids": [
+    "CubismoMARExpressMDQ2027",
     "WelcomeFTOAthens2027",
     "ChengduWelcomingSpring2027",
     "FMCWarszawa2027",
@@ -502,7 +503,6 @@
     "WC2027",
     "LisboaChampionship2026",
     "UCSBNovemberWeekday2026",
-    "TorontoWeeknightsIII2026",
-    "CambodiaChampionship2026"
+    "TorontoWeeknightsIII2026"
   ]
 }
