@@ -1,9 +1,14 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-23T10:42:58+00:00",
-  "last_announced_at": "2026-12-23T10:37:38.000Z",
+  "last_checked_at": "2026-12-23T17:47:23+00:00",
+  "last_announced_at": "2026-12-23T16:57:53.000Z",
   "recent_ids": [
+    "FMCBLRJan2027",
+    "NorthLakesClockClash2027",
+    "CFGoesCrazyIIIBrzeziny2027",
+    "RepublicCubeOpenBLR2027",
+    "OctahedronRajshahi2027",
     "FTOBahia2027",
     "WPIWinter2027",
     "OaklandCountyQuietFMC2027",
@@ -498,11 +503,6 @@
     "NorfolkWinter2027",
     "FMCCubingChina2026",
     "DomazliceWinter2026",
-    "BrightonOddDay2027",
-    "BrightonEvenDay2027",
-    "CyprusNationals2026",
-    "SFRAASideOpen2026",
-    "BacktoSquare1inRottne2026",
-    "MadaSeasonClosing2026"
+    "BrightonOddDay2027"
   ]
 }
