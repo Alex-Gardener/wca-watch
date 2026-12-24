@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-24T17:36:20+00:00",
-  "last_announced_at": "2026-12-24T16:04:06.000Z",
+  "last_checked_at": "2026-12-24T22:37:55+00:00",
+  "last_announced_at": "2026-12-24T22:36:20.000Z",
   "recent_ids": [
+    "CartagenaUPCTOpen2027",
+    "GanjaWinterMinxOpen2027",
     "PenghuCubeOpen2027",
     "AVMWinter2027",
     "FMCBLRJan2027",
@@ -501,8 +503,6 @@
     "NoPlaceLikeKansas2026",
     "DFWWeeknights52026",
     "WLSListopadII2026",
-    "UCSDPBQ2026",
-    "NorfolkWinter2027",
-    "FMCCubingChina2026"
+    "UCSDPBQ2026"
   ]
 }
