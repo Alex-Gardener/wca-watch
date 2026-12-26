@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-26T20:16:31+00:00",
-  "last_announced_at": "2026-12-26T18:28:22.000Z",
+  "last_checked_at": "2026-12-26T23:55:05+00:00",
+  "last_announced_at": "2026-12-26T23:42:29.000Z",
   "recent_ids": [
+    "SampaKiin2027",
+    "AlaCartaDiTella2027",
     "GouverneurIXtoFive2027",
     "OttawaSpring2027",
     "SaskatoonWinter2027",
@@ -501,8 +503,6 @@
     "VERKXXIII2026",
     "LarchmontTGIFII2026",
     "FTODebutinRichmond2027",
-    "PolishChampionship2026",
-    "ManhattanMatineeFavorites2026",
-    "SunflowerStateKS2027"
+    "PolishChampionship2026"
   ]
 }
