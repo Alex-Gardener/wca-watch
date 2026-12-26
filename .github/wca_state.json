@@ -1,9 +1,12 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-26T02:32:22+00:00",
-  "last_announced_at": "2026-12-26T02:09:29.000Z",
+  "last_checked_at": "2026-12-26T16:07:17+00:00",
+  "last_announced_at": "2026-12-26T12:51:52.000Z",
   "recent_ids": [
+    "SaskatoonWinter2027",
+    "CalgaryNxN2027",
+    "KabankalanSpeedcubingOpen2027",
     "SanValentinenRadioSCZ2027",
     "TokyoWinter2027",
     "Mentallinn2027",
@@ -500,9 +503,6 @@
     "ManhattanMatineeFavorites2026",
     "SunflowerStateKS2027",
     "ZephyrCubeBash2027",
-    "UTAalcubo2026",
-    "SplitCubingDay2027",
-    "ZagrebCubingSeriesIII2026",
-    "ErlangenOpenV2027"
+    "UTAalcubo2026"
   ]
 }
