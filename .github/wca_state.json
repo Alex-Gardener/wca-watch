@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-28T10:11:55+00:00",
-  "last_announced_at": "2026-12-28T09:48:54.000Z",
+  "last_checked_at": "2026-12-28T21:00:57+00:00",
+  "last_announced_at": "2026-12-28T20:15:34.000Z",
   "recent_ids": [
+    "IzmirFTOpen2027",
+    "WinterPBQIsrael2027",
     "MegaGameIII2027",
     "Bercher2027",
     "CanadianChampionship2027",
@@ -501,8 +503,6 @@
     "LancasterWinter2027",
     "NxNNewYearinLugano2026",
     "ClockFTOinLugano2027",
-    "LasNacionalesdeGuatemala2026",
-    "3x3InSanDiegoC2026",
-    "3x3InSanDiegoB2026"
+    "LasNacionalesdeGuatemala2026"
   ]
 }
