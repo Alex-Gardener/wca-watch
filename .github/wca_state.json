@@ -1,9 +1,12 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-28T21:00:57+00:00",
-  "last_announced_at": "2026-12-28T20:15:34.000Z",
+  "last_checked_at": "2026-12-29T03:55:23+00:00",
+  "last_announced_at": "2026-12-28T23:25:04.000Z",
   "recent_ids": [
+    "LateinLarchmont2027",
+    "ViennaFasching2027",
+    "UCSBMinxOff2027",
     "IzmirFTOpen2027",
     "WinterPBQIsrael2027",
     "MegaGameIII2027",
@@ -500,9 +503,6 @@
     "NewProvidenceWinterAM2027",
     "BelgianNationals2026",
     "NacionalesdeGuatemalaES2026",
-    "LancasterWinter2027",
-    "NxNNewYearinLugano2026",
-    "ClockFTOinLugano2027",
-    "LasNacionalesdeGuatemala2026"
+    "LancasterWinter2027"
   ]
 }
