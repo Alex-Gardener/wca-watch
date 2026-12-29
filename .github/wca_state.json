@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-29T03:55:23+00:00",
-  "last_announced_at": "2026-12-28T23:25:04.000Z",
+  "last_checked_at": "2026-12-29T20:19:42+00:00",
+  "last_announced_at": "2026-12-29T19:10:17.000Z",
   "recent_ids": [
+    "MiniMentalMilanoIX2027",
+    "Questemperf2027",
     "LateinLarchmont2027",
     "ViennaFasching2027",
     "UCSBMinxOff2027",
@@ -501,8 +503,6 @@
     "BowlingGreenSpring2027",
     "NewProvidenceWinterPM2027",
     "NewProvidenceWinterAM2027",
-    "BelgianNationals2026",
-    "NacionalesdeGuatemalaES2026",
-    "LancasterWinter2027"
+    "BelgianNationals2026"
   ]
 }
