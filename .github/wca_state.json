@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-30T16:28:08+00:00",
-  "last_announced_at": "2026-12-30T15:44:27.000Z",
+  "last_checked_at": "2026-12-30T22:23:50+00:00",
+  "last_announced_at": "2026-12-30T19:01:06.000Z",
   "recent_ids": [
+    "ManoaLiiMalaki2027",
     "LaSalleAtuntaquiOpen2027",
     "KampinKuutiopaivat2027",
     "CardiffWinter2027",
@@ -502,7 +503,6 @@
     "EspritCubizarreAnglet2027",
     "LatvijasKlusaisCempionats2026",
     "SwisscubingCupFinal2026",
-    "ThailandQuietChampionship2026",
-    "LatvijasCempionats2026"
+    "ThailandQuietChampionship2026"
   ]
 }
