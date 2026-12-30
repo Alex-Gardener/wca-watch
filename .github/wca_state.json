@@ -1,9 +1,13 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-29T20:19:42+00:00",
-  "last_announced_at": "2026-12-29T19:10:17.000Z",
+  "last_checked_at": "2026-12-30T01:28:44+00:00",
+  "last_announced_at": "2026-12-30T00:03:35.000Z",
   "recent_ids": [
+    "SurviveFMCinHyderabad2027",
+    "ManhattanBeachSpringMini2027",
+    "MiddleGASpringScramble2027",
+    "JoyeuxAnniverChelles2027",
     "MiniMentalMilanoIX2027",
     "Questemperf2027",
     "LateinLarchmont2027",
@@ -499,10 +503,6 @@
     "RiverHillFall2026",
     "BiascaSunset2026",
     "NxNebraska2026",
-    "LittleCubesinBacolod2026",
-    "BowlingGreenSpring2027",
-    "NewProvidenceWinterPM2027",
-    "NewProvidenceWinterAM2027",
-    "BelgianNationals2026"
+    "LittleCubesinBacolod2026"
   ]
 }
