@@ -1,9 +1,11 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-30T01:28:44+00:00",
-  "last_announced_at": "2026-12-30T00:03:35.000Z",
+  "last_checked_at": "2026-12-30T08:29:58+00:00",
+  "last_announced_at": "2026-12-30T04:14:01.000Z",
   "recent_ids": [
+    "TamalitoOpenPuebla2027",
+    "PinoySideEventsOpen2027",
     "SurviveFMCinHyderabad2027",
     "ManhattanBeachSpringMini2027",
     "MiddleGASpringScramble2027",
@@ -501,8 +503,6 @@
     "UberlandiaOpen2026",
     "ChillininChesterton2026",
     "RiverHillFall2026",
-    "BiascaSunset2026",
-    "NxNebraska2026",
-    "LittleCubesinBacolod2026"
+    "BiascaSunset2026"
   ]
 }
