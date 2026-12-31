@@ -1,9 +1,13 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2026-12-30T22:23:50+00:00",
-  "last_announced_at": "2026-12-30T19:01:06.000Z",
+  "last_checked_at": "2026-12-31T02:57:23+00:00",
+  "last_announced_at": "2026-12-31T02:11:51.000Z",
   "recent_ids": [
+    "SummerGirosenJujuy2027",
+    "PleaseBeQuietSantaCruz2027",
+    "WesternChampionship2027",
+    "WesternFMCChampionship2027",
     "ManoaLiiMalaki2027",
     "LaSalleAtuntaquiOpen2027",
     "KampinKuutiopaivat2027",
@@ -499,10 +503,6 @@
     "BernCubingFestival2027",
     "Uppsalaligan4Blanker2026",
     "GapanChristmasOpen2026",
-    "HoradoFTOBrasilia2027",
-    "EspritCubizarreAnglet2027",
-    "LatvijasKlusaisCempionats2026",
-    "SwisscubingCupFinal2026",
-    "ThailandQuietChampionship2026"
+    "HoradoFTOBrasilia2027"
   ]
 }
