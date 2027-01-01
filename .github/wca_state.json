@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2027-01-01T00:09:36+00:00",
-  "last_announced_at": "2026-12-31T22:15:39.000Z",
+  "last_checked_at": "2027-01-01T22:09:41+00:00",
+  "last_announced_at": "2027-01-01T16:28:16.000Z",
   "recent_ids": [
+    "GoldenIsles2027",
     "FosterCityMiniIII2027",
     "QuickQbingQlisse2027",
     "FastTurningOruro2027",
@@ -502,7 +503,6 @@
     "BucharestCubingNovember2026",
     "FaceTurningAuckland2027",
     "QuezonCityFTOTryOut2027",
-    "TrondheimMentalBreakdown2026",
-    "HuntingtonParkFall2026"
+    "TrondheimMentalBreakdown2026"
   ]
 }
