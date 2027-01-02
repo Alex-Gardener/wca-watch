@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2027-01-02T02:51:02+00:00",
-  "last_announced_at": "2027-01-02T00:04:11.000Z",
+  "last_checked_at": "2027-01-02T17:00:52+00:00",
+  "last_announced_at": "2027-01-02T16:21:24.000Z",
   "recent_ids": [
+    "FTOCaracasOpen2027",
     "UnicenOpenSCZ2027",
     "GoldenIsles2027",
     "FosterCityMiniIII2027",
@@ -502,7 +503,6 @@
     "LeopardstownCubeRaces2026",
     "PakistanNationals2026",
     "BucharestCubingNovember2026",
-    "FaceTurningAuckland2027",
-    "QuezonCityFTOTryOut2027"
+    "FaceTurningAuckland2027"
   ]
 }
