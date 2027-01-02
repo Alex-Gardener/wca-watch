@@ -1,9 +1,10 @@
 {
   "version": 2,
   "initialized_at": "2026-07-29T07:37:36+00:00",
-  "last_checked_at": "2027-01-01T22:09:41+00:00",
-  "last_announced_at": "2027-01-01T16:28:16.000Z",
+  "last_checked_at": "2027-01-02T02:51:02+00:00",
+  "last_announced_at": "2027-01-02T00:04:11.000Z",
   "recent_ids": [
+    "UnicenOpenSCZ2027",
     "GoldenIsles2027",
     "FosterCityMiniIII2027",
     "QuickQbingQlisse2027",
@@ -502,7 +503,6 @@
     "PakistanNationals2026",
     "BucharestCubingNovember2026",
     "FaceTurningAuckland2027",
-    "QuezonCityFTOTryOut2027",
-    "TrondheimMentalBreakdown2026"
+    "QuezonCityFTOTryOut2027"
   ]
 }
